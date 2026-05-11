@@ -1,0 +1,6 @@
+privacy_area,rule,public_release_guidance
+Personal information,"Customer names, emails, phone numbers, and street addresses are not included.",Safe for public posting.
+Quotes,Quote-management fields were removed because exact customer quotes are not part of this public dataset.,Do not add quotes unless real permission exists.
+Health comments,"Wellness-related themes are self-reported customer interaction themes, not medical evidence.",Avoid medical claims.
+State or region,State-level information may be used if it does not identify a person.,Use broad geography only.
+Unknown values,Unknown is retained where historical records were incomplete.,Do not fabricate missing values.

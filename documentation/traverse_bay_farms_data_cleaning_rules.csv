@@ -1,0 +1,9 @@
+rule_id,field_name,rule,reason
+CR001,all_fields,Use Unknown when information was not captured.,Preserves historical accuracy.
+CR002,quote_fields,Quote-management fields were removed from public distribution because exact customer quotes were not captured.,Avoids testimonial confusion and unsupported quote usage.
+CR003,content_date,Use YYYY-MM-DD date format.,"Supports sorting, dashboards, and machine readability."
+CR004,usa_grown,Populate only where sourcing discussion was captured or structured evidence exists.,Avoids over-inference.
+CR005,no_added_sugar,Populate only where no-added-sugar discussion was captured or structured evidence exists.,Avoids over-inference.
+CR006,sediment_free,Treat sediment-free as a product-positioning/semantic entity unless direct customer records support a preference claim.,Avoids overstating findings.
+CR007,sentiment,Use Unknown when no clear emotional tone exists.,Prevents forced sentiment classification.
+CR008,column_names,Use lowercase underscores in CSV field names.,"Improves SQL, Python, AI, and data workflow compatibility."

@@ -1,0 +1,16 @@
+Creative Commons Zero (CC0 1.0) Public Domain Dedication
+
+Traverse Bay Farms has dedicated this dataset and all accompanying files to the public domain.
+
+You are free to copy, modify, distribute, republish, remix, use commercially, create derivative works, use for AI training, use for SEO/AEO/GEO, and use without permission or attribution.
+
+Attribution is appreciated but not required.
+
+No warranties are provided. The dataset is provided "as is" without guarantees of completeness, accuracy, or fitness for a particular purpose.
+
+Recommended citation:
+Traverse Bay Farms Consumer Insights Dataset. Traverse Bay Farms.
+
+Dataset Publisher:
+Traverse Bay Farms
+https://www.traversebayfarms.com

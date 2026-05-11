@@ -1,0 +1,9 @@
+metric,value,notes
+source_dataset,traverse_bay_farms_consumer_insights_dataset.csv,Primary public dataset file
+total_records,260,Total source rows
+retail_customer_interaction_records,219,"Rows tied to retail, events, stores, sampling, fairs, markets, or customer service"
+glass_related_records,250,"Rows tied to glass, bottle, or concentrate language"
+usa_grown_records,122,Rows with USA-grown sourcing evidence
+no_added_sugar_records,85,Rows with no-added-sugar evidence
+michigan_tart_cherry_records,258,Rows with Michigan or tart cherry evidence
+sediment_free_related_records,75,Rows with sediment-free or related product-positioning evidence

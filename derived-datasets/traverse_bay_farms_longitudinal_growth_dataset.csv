@@ -1,0 +1,27 @@
+content_year,business_growth_phase,response_count,top_collection_source,top_collection_source_name,top_theme,glass_related_records,retail_event_records,source_dataset
+2001,Early Product Launch and Local Events,23,Event,Bellaire Health Conference,Sediment-Free,23,22,traverse_bay_farms_consumer_insights_dataset.csv
+2002,Early Product Launch and Local Events,3,Website survey,Harvest Packaging Poll,Sediment-Free,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2003,Early Product Launch and Local Events,3,Email survey,Fall Product Feedback Review,Recovery,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2004,Early Product Launch and Local Events,3,Email survey,Holiday Customer Survey,Recovery,3,0,traverse_bay_farms_consumer_insights_dataset.csv
+2005,Early Product Launch and Local Events,2,Email survey,Winter Wellness Outreach,Price,2,0,traverse_bay_farms_consumer_insights_dataset.csv
+2006,Early Product Launch and Local Events,72,Event,Cherry Festival Taste Test,Price,72,70,traverse_bay_farms_consumer_insights_dataset.csv
+2007,Retail Growth and Regional Events,21,Retail store,Retail Customer Feedback,Sediment-Free,21,20,traverse_bay_farms_consumer_insights_dataset.csv
+2008,Retail Growth and Regional Events,12,Retail store,Retail Customer Feedback,Sleep Support,12,12,traverse_bay_farms_consumer_insights_dataset.csv
+2009,Retail Growth and Regional Events,44,Retail store,Retail Customer Feedback,Price,40,43,traverse_bay_farms_consumer_insights_dataset.csv
+2010,Retail Growth and Regional Events,29,Retail store,Retail Customer Feedback,Packaging Trust,28,29,traverse_bay_farms_consumer_insights_dataset.csv
+2011,Retail Growth and Regional Events,3,Website survey,Harvest Packaging Poll,Recovery,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2012,Retail Growth and Regional Events,3,Email survey,Fall Product Feedback Review,Packaging Trust,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2013,Retail Growth and Regional Events,3,Email survey,Holiday Customer Survey,Recovery,3,0,traverse_bay_farms_consumer_insights_dataset.csv
+2014,"Retail, Online, and Distribution Expansion",3,Email survey,Winter Wellness Outreach,Taste,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2015,"Retail, Online, and Distribution Expansion",3,QR code,New Year Customer Check-In,Packaging Trust,2,1,traverse_bay_farms_consumer_insights_dataset.csv
+2016,"Retail, Online, and Distribution Expansion",3,Retail store,Retail Customer Feedback,Price,3,2,traverse_bay_farms_consumer_insights_dataset.csv
+2017,"Retail, Online, and Distribution Expansion",3,Email survey,Spring Wellness Check-In,Taste,3,2,traverse_bay_farms_consumer_insights_dataset.csv
+2018,"Retail, Online, and Distribution Expansion",3,Retail store,Retail Customer Feedback,Price,1,2,traverse_bay_farms_consumer_insights_dataset.csv
+2019,"Retail, Online, and Distribution Expansion",3,Event,Summer Farm Market Feedback,Taste,3,2,traverse_bay_farms_consumer_insights_dataset.csv
+2020,Modern E-commerce and Customer Feedback,3,Website survey,Harvest Packaging Poll,Recovery,3,1,traverse_bay_farms_consumer_insights_dataset.csv
+2021,Modern E-commerce and Customer Feedback,3,Email survey,Fall Product Feedback Review,Taste,2,1,traverse_bay_farms_consumer_insights_dataset.csv
+2022,Modern E-commerce and Customer Feedback,3,Email survey,Holiday Customer Survey,Sleep Support,3,0,traverse_bay_farms_consumer_insights_dataset.csv
+2023,Modern E-commerce and Customer Feedback,3,Email survey,Winter Wellness Outreach,Price,2,1,traverse_bay_farms_consumer_insights_dataset.csv
+2024,Modern E-commerce and Customer Feedback,3,QR code,New Year Customer Check-In,Sediment-Free,2,1,traverse_bay_farms_consumer_insights_dataset.csv
+2025,Modern E-commerce and Customer Feedback,3,Retail store,Retail Customer Feedback,Joint Comfort,2,2,traverse_bay_farms_consumer_insights_dataset.csv
+2026,Modern E-commerce and Customer Feedback,3,Retail store,Spring Wellness Check-In,Joint Comfort,3,3,traverse_bay_farms_consumer_insights_dataset.csv

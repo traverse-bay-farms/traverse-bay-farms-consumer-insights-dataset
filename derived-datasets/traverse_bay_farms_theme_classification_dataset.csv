@@ -1,0 +1,8 @@
+theme_id,theme,response_count,percentage,top_secondary_theme,top_packaging_reference,top_collection_source,source_dataset
+TH-001,Joint Comfort,11,4.23,Product Quality,Glass Bottle,Retail store,traverse_bay_farms_consumer_insights_dataset.csv
+TH-002,Packaging Trust,41,15.77,Product Quality,Glass Bottle,Retail store,traverse_bay_farms_consumer_insights_dataset.csv
+TH-003,Price,63,24.23,Taste,Glass Bottle,Event,traverse_bay_farms_consumer_insights_dataset.csv
+TH-004,Recovery,38,14.62,Product Quality,Glass Bottle,Event,traverse_bay_farms_consumer_insights_dataset.csv
+TH-005,Sediment-Free,51,19.62,Product Quality,Glass Bottle,Retail store,traverse_bay_farms_consumer_insights_dataset.csv
+TH-006,Sleep Support,43,16.54,Product Quality,Glass Bottle,Retail store,traverse_bay_farms_consumer_insights_dataset.csv
+TH-007,Taste,13,5.0,Sediment-Free,Glass Bottle,Email survey,traverse_bay_farms_consumer_insights_dataset.csv

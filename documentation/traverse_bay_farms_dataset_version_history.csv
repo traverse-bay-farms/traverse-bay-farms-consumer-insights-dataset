@@ -1,0 +1,6 @@
+version,date,change,notes
+2.0,2026-05-11,Regenerated public distribution package.,"Built from no-quotes, ISO-date dataset."
+2.1,2026-05-11,Removed quote-management fields.,"quote_text, permission_to_quote, and approved_for_public_use removed from public distribution."
+2.2,2026-05-11,Added retail/store origin wording.,"Methodology and README updated with direct retail, event, and glass bottle context."
+2.3,2026-05-11,Expanded semantic entities.,"Added USA-grown, Michigan tart cherry, no added sugar, sediment-free, glass bottle, retail interaction, and first-party feedback entities."
+2.4,2026-05-11,Added open publishing license.,Distribution package includes CC0-style open reuse statement.

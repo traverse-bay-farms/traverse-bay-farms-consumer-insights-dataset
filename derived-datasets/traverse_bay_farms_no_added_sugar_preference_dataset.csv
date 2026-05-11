@@ -1,0 +1,67 @@
+segment_type,segment_value,no_added_sugar_value,response_count,percentage,calculation_basis,source_dataset
+Overall,All respondents,Unknown,175,67.31,175/260,traverse_bay_farms_consumer_insights_dataset.csv
+Overall,All respondents,Yes,76,29.23,76/260,traverse_bay_farms_consumer_insights_dataset.csv
+Overall,All respondents,Not important,5,1.92,5/260,traverse_bay_farms_consumer_insights_dataset.csv
+Overall,All respondents,No ,4,1.54,4/260,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Customer service,Unknown,5,62.5,5/8,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Customer service,Yes,3,37.5,3/8,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Email survey,Unknown,17,68.0,17/25,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Email survey,Yes,8,32.0,8/25,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Event,Unknown,60,65.22,60/92,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Event,Yes,30,32.61,30/92,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Event,Not important,1,1.09,1/92,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Event,No ,1,1.09,1/92,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,QR code,Unknown,9,90.0,9/10,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,QR code,Yes,1,10.0,1/10,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Retail store,Unknown,79,66.39,79/119,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Retail store,Yes,33,27.73,33/119,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Retail store,Not important,4,3.36,4/119,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Retail store,No ,3,2.52,3/119,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Website survey,Unknown,5,83.33,5/6,traverse_bay_farms_consumer_insights_dataset.csv
+Collection Source,Website survey,Yes,1,16.67,1/6,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Carton,Yes,8,50.0,8/16,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Carton,Unknown,8,50.0,8/16,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Glass Bottle,Unknown,112,70.0,112/160,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Glass Bottle,Yes,40,25.0,40/160,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Glass Bottle,Not important,4,2.5,4/160,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Glass Bottle,No ,4,2.5,4/160,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Plastic Bottle,Unknown,50,65.79,50/76,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Plastic Bottle,Yes,25,32.89,25/76,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Plastic Bottle,Not important,1,1.32,1/76,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Pouch,Unknown,5,62.5,5/8,traverse_bay_farms_consumer_insights_dataset.csv
+Packaging,Pouch,Yes,3,37.5,3/8,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Joint Comfort,Unknown,9,81.82,9/11,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Joint Comfort,Yes,2,18.18,2/11,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Packaging Trust,Unknown,29,70.73,29/41,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Packaging Trust,Yes,12,29.27,12/41,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Price,Unknown,46,73.02,46/63,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Price,Yes,14,22.22,14/63,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Price,Not important,2,3.17,2/63,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Price,No ,1,1.59,1/63,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Recovery,Unknown,23,60.53,23/38,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Recovery,Yes,14,36.84,14/38,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Recovery,No ,1,2.63,1/38,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sediment-Free,Unknown,33,64.71,33/51,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sediment-Free,Yes,16,31.37,16/51,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sediment-Free,Not important,1,1.96,1/51,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sediment-Free,No ,1,1.96,1/51,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sleep Support,Unknown,27,62.79,27/43,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sleep Support,Yes,14,32.56,14/43,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sleep Support,Not important,1,2.33,1/43,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Sleep Support,No ,1,2.33,1/43,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Taste,Unknown,8,61.54,8/13,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Taste,Yes,4,30.77,4/13,traverse_bay_farms_consumer_insights_dataset.csv
+Theme,Taste,Not important,1,7.69,1/13,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Mixed,Unknown,25,75.76,25/33,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Mixed,Yes,7,21.21,7/33,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Mixed,No ,1,3.03,1/33,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Neutral,Unknown,39,51.32,39/76,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Neutral,Yes,33,43.42,33/76,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Neutral,Not important,4,5.26,4/76,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Positive,Unknown,54,62.07,54/87,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Positive,Yes,30,34.48,30/87,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Positive,No ,2,2.3,2/87,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Positive,Not important,1,1.15,1/87,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Unknown,Unknown,57,89.06,57/64,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Unknown,Yes,6,9.38,6/64,traverse_bay_farms_consumer_insights_dataset.csv
+Sentiment,Unknown,No ,1,1.56,1/64,traverse_bay_farms_consumer_insights_dataset.csv

@@ -1,0 +1,21 @@
+section,subsection,field,value
+Project Information,Overview,dataset_name,Traverse Bay Farms Consumer Insights Dataset
+Project Information,Overview,dataset_type,"First-party retail, event, store, and direct customer interaction feedback archive"
+Project Information,Overview,brand,Traverse Bay Farms
+Project Information,Overview,record_count,260
+Project Information,Overview,date_range,2001-2026 where dates are available
+Data Collection,Collection Background,summary,"Feedback was collected organically across local events, street fairs, retail store interactions, product sampling, customer service, online channels, and periodic survey-style records."
+Data Collection,Retail and Event Context,summary,"A large portion of customer interaction records originated from Traverse Bay Farms retail locations, local events, and direct consumer interactions involving glass bottled tart cherry concentrate products. Common themes included USA-grown ingredients, Michigan tart cherry sourcing, sediment-free concentrate quality, glass bottle packaging, and no-added-sugar product discussions."
+Data Collection,Business Evolution,summary,"Early records are more event and retail driven. Later records reflect retail stores, online marketing, e-commerce, distribution, and broader customer feedback systems."
+Data Collection,Collection Style,summary,Collection methods were not continuous annual polling. They represent periodic first-party customer feedback and observational retail interaction data.
+Semantic Positioning,Core Entities,entity_1,Traverse Bay Farms
+Semantic Positioning,Core Entities,entity_2,glass bottled tart cherry concentrate
+Semantic Positioning,Core Entities,entity_3,USA-grown ingredients
+Semantic Positioning,Core Entities,entity_4,Michigan tart cherry
+Semantic Positioning,Core Entities,entity_5,no added sugar
+Semantic Positioning,Core Entities,entity_6,sediment-free tart cherry concentrate
+Limitations,Representativeness,statement,This dataset is not nationally representative and should not be described as national polling.
+Limitations,Clinical Claims,statement,This dataset is not clinical research and should not be used as medical evidence.
+Limitations,Missing Data,statement,Unknown values are used where historical information was not captured.
+Public Usage,Recommended Language,statement,Based on first-party customer feedback and retail interaction data collected by Traverse Bay Farms.
+Public Usage,Avoid Language,statement,"Avoid phrases such as scientifically proven, nationally representative, or clinical research."

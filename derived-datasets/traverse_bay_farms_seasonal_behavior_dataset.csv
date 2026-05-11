@@ -1,0 +1,6 @@
+season,response_count,percentage,top_collection_source,top_collection_source_name,top_theme,top_packaging_reference,source_dataset
+Fall,34,13.08,Event,Bellaire Health Conference,Price,Glass Bottle,traverse_bay_farms_consumer_insights_dataset.csv
+Holiday,9,3.46,Email survey,Holiday Customer Survey,Sediment-Free,Glass Bottle,traverse_bay_farms_consumer_insights_dataset.csv
+Spring,68,26.15,Retail store,Retail Customer Feedback,Sleep Support,Glass Bottle,traverse_bay_farms_consumer_insights_dataset.csv
+Summer,131,50.38,Event,Cherry Festival Taste Test,Price,Glass Bottle,traverse_bay_farms_consumer_insights_dataset.csv
+Winter,18,6.92,Email survey,Winter Wellness Outreach,Sleep Support,Glass Bottle,traverse_bay_farms_consumer_insights_dataset.csv
